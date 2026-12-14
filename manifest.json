@@ -1,0 +1,19 @@
+{
+  "name": "MHB Construction — MHB BuildTrack",
+  "short_name": "MHB BuildTrack",
+  "description": "Live construction progress tracking, BOQ payment milestones, and material oversight by MHB Construction.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#EDEAE4",
+  "theme_color": "#EDEAE4",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
